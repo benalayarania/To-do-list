@@ -47,6 +47,10 @@ Open `index.html` in a browser, or serve it with `python -m http.server 8080`.
 - No cloud sync: data lives in one browser on one device
 - The UI itself has no automated tests (the logic does)
 
+## License
+
+Released under the [MIT License](LICENSE).
+
 ## Author
 
 Rania Ben Alaya — [@benalayarania](https://github.com/benalayarania)
